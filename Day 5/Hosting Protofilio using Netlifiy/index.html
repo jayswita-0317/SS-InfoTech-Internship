@@ -1,151 +1,336 @@
 <!DOCTYPE html>
 <html lang="en">
-    
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta name="description" content="Jayswita Gurde — Web Developer. Portfolio showcasing responsive projects and contact details.">
+    <title>Jayswita Gurde Portfolio</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <title>Portfolio Website</title>
 </head>
 <body>
-    <header>
-         <a href="#" class="logo">Pranav.dev</a>
 
-        <nav>
-            <a href="#" class="active">Home</a>
-            <a href="#skills">Skills</a>
-            <a href="#education">Education</a>
-            <a href="#experience">Experience</a>
-            <a href="#contact">Contact</a>
-</nav>
-    </header>
-    <section class="home">
-        <div class="home-img">
-            <img src="main.jpg" alt="">
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Jayswita Gurde
         </div>
-        <div class="home-content">
-            <h1>Hi, It's <span>Pranav</span></h1>
-            <h3 class="typing-text">I'm a <span></span></h3>
-           <p>Computer Science student passionate about Cybersecurity,Artificial Intelligence, and System Development.I enjoy building security tools, AI assistants,and experimenting with networking in my home lab. </p>
-            <div class="social-icons">
-                <a href="https://linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com"><i class="fa-brands fa-github"></i></a>
-                <a href="https://twitter.com"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="https://instagram.com"><i class="fa-brands fa-instagram"></i></a>
-            </div>
-            <a href="#" class="btn">Hire me</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <a href="https://www.linkedin.com/in/jayswita-gurde-94a259365" target="_blank" rel="noopener noreferrer" class="nav-social">LinkedIn</a>
+            <a href="https://github.com/jayswita-0317" target="_blank" rel="noopener noreferrer" class="nav-social">GitHub</a>
         </div>
+
+    </nav>
+
+    <!-- Home Section -->
+
+    <section id="home" class="home">
+
+        <div class="profile-image">
+            <img src="profile.png" alt="Portrait of Jayswita Gurde" loading="lazy" decoding="async">
+        </div>
+
+        <h1>Jayswita Gurde</h1>
+
+        <h2 id="typing-text">
+            Passionate Web Developer
+        </h2>
+
+        <p>
+            B.Tech CSE (Data Science) Student at
+            Suryodaya College of Engineering and Technology
+        </p>
+
+        <div class="buttons">
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+            <a href="resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                Download CV
+            </a>
+        </div>
+
+        <div class="social-links">
+
+            <a href="https://www.linkedin.com/in/jayswita-gurde-94a259365" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+
+            <a href="https://github.com/jayswita-0317" target="_blank" rel="noopener noreferrer">
+                GitHub
+            </a>
+
+        </div>
+
     </section>
-        <section class="skills" id="skills">
 
-<h2 class="heading">Skills</h2>
+    <!-- About Section -->
 
-<div class="skills-grid">
+    <section id="about" class="section">
 
-    <div class="skill">
-        <div class="skill-info"><h4>Python</h4><span>Advanced</span></div>
-        <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
-    </div>
+        <h2>About Me</h2>
 
-    <div class="skill">
-        <div class="skill-info"><h4>HTML / CSS</h4><span>Advanced</span></div>
-        <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
-    </div>
+        <p>
+            Hello! I'm Jayswita Gurde, a B.Tech CSE (Data Science)
+            student at Suryodaya College of Engineering and Technology.
+        </p>
 
-    <div class="skill">
-        <div class="skill-info"><h4>Cybersecurity</h4><span>Intermediate</span></div>
-        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
-    </div>
+        <br>
 
-    <div class="skill">
-        <div class="skill-info"><h4>Networking</h4><span>Intermediate</span></div>
-        <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
-    </div>
+        <p>
+            I am passionate about web development and continuously
+            improving my skills in HTML, CSS and JavaScript.
+        </p>
 
-    <div class="skill">
-        <div class="skill-info"><h4>Linux</h4><span>Advanced</span></div>
-        <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
-    </div>
+        <br>
 
-    <div class="skill">
-        <div class="skill-info"><h4>AI Development</h4><span>Intermediate</span></div>
-        <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
-    </div>
+        <p>
+            I enjoy creating responsive and user-friendly websites
+            while learning new technologies and coding techniques.
+        </p>
 
-</div>
+    </section>
 
-</section>
-<section class="education" id="education">
+    <!-- Skills Section -->
 
-<h2 class="heading">Education</h2>
+    <section id="skills" class="section">
 
-<div class="timeline">
+        <h2>Skills</h2>
 
-    <div class="timeline-item">
-        <span class="time">2025 - Present</span>
-        <h3>Bachelor of Computer Science</h3>
-        <p>University — Focus: Cybersecurity, Artificial Intelligence.</p>
-    </div>
+        <div class="skills-list">
+            <div class="skill">
+                <div class="skill-head">
+                    <span>HTML</span>
+                    <span class="skill-percent">100%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
+                    <div class="progress-fill" data-level="100"></div>
+                </div>
+            </div>
 
-    <div class="timeline-item">
-        <span class="time">2022 - 2024</span>
-        <h3>High School Diploma</h3>
-        <p>Relevant coursework: Mathematics, Computer Science.</p>
-    </div>
+            <div class="skill">
+                <div class="skill-head">
+                    <span>CSS</span>
+                    <span class="skill-percent">95%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="95">
+                    <div class="progress-fill" data-level="95"></div>
+                </div>
+            </div>
 
-</div>
+            <div class="skill">
+                <div class="skill-head">
+                    <span>JavaScript</span>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90">
+                    <div class="progress-fill" data-level="90"></div>
+                </div>
+            </div>
 
-</section>
-<section class="experience" id="experience">
+            <div class="skill">
+                <div class="skill-head">
+                    <span>GitHub</span>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">
+                    <div class="progress-fill" data-level="85"></div>
+                </div>
+            </div>
 
-<h2 class="heading">Experience</h2>
-
-<div class="experience-list">
-
-    <article class="experience-card">
-        <h3>AI Voice Assistant — Personal Project</h3>
-        <span class="role-time">2024 — Present</span>
-        <p>Built a voice-enabled assistant using speech-to-text, intent handling and lightweight ML models. Integrated local tools and automation for home-lab tasks.</p>
-    </article>
-
-    <article class="experience-card">
-        <h3>Home Lab Networking & Monitoring</h3>
-        <span class="role-time">2023 — Present</span>
-        <p>Designed network topology, automated monitoring, and deployable configs for testing security scenarios.</p>
-    </article>
-
-</div>
-
-</section>
-<section class="contact" id="contact">
-
-<h2 class="heading">Contact</h2>
-
-<div class="contact-grid">
-
-    <div class="contact-info">
-        <p><strong>Email:</strong> <a href="mailto:pranav@example.com">pranavNavghare46@example.com</a></p>
-        <p><strong>Phone:</strong> +91 9356671329</p>
-        <p><strong>Location:</strong> Nagpur, India</p>
-        <div class="social-icons contact-social">
-            <a href="https://linkedin.com"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://github.com"><i class="fa-brands fa-github"></i></a>
         </div>
-    </div>
 
-    <form class="contact-form" id="contactForm">
-        <input type="text" id="userName" placeholder="Your Name" required>
-        <input type="email" id="userEmail" placeholder="Your Email" required>
-        <input type="text" id="userSubject" placeholder="Subject">
-        <textarea rows="6" id="userMessage" placeholder="Your Message" required></textarea>
-        <button type="submit" class="btn">Send Message</button>
-        <div id="formMessage" class="form-message"></div>
-    </form>
+    </section>
 
-</div>
+    <!-- Projects Section -->
 
-</section>
-<script src="script.js"></script>
+    <section id="projects" class="section">
+
+        <h2>Selected Projects</h2>
+
+        <p>Work samples focused on clean UI, responsive layouts, and maintainable code — ready for production and handoff to engineering teams.</p>
+
+        <div class="projects-grid">
+
+            <article class="project-card">
+                <div class="project-thumb">
+                    <img src="assets/form.svg" alt="Registration form screenshot" loading="lazy" decoding="async">
+                </div>
+                <div class="project-info">
+                    <h3>Registration System (Responsive)</h3>
+                    <p>Accessible, validated registration flow with client-side checks, ARIA-friendly labels, and progressive enhancement for offline use.</p>
+                    <ul class="tech">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Vanilla JS</li>
+                    </ul>
+                    <div class="project-links">
+                        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Live</a>
+                        <a class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Code</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-thumb">
+                    <img src="assets/calculator.svg" alt="Calculator app screenshot" loading="lazy" decoding="async">
+                </div>
+                <div class="project-info">
+                    <h3>Calculator App (Modular)</h3>
+                    <p>Small utility with modular JS structure and unit-test hooks; demonstrates clear separation of concerns and simple API for reuse.</p>
+                    <ul class="tech">
+                        <li>ES6</li>
+                        <li>Unit Tests</li>
+                        <li>CI-ready</li>
+                    </ul>
+                    <div class="project-links">
+                        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Demo</a>
+                        <a class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-thumb">
+                    <img src="assets/todo.svg" alt="To-do list screenshot" loading="lazy" decoding="async">
+                </div>
+                <div class="project-info">
+                    <h3>Task Manager (Local Storage)</h3>
+                    <p>Feature-ready task app with persistence, edit/delete actions, and a small UX-first design focused on productivity.</p>
+                    <ul class="tech">
+                        <li>Vanilla JS</li>
+                        <li>LocalStorage</li>
+                        <li>Responsive</li>
+                    </ul>
+                    <div class="project-links">
+                        <a class="btn" href="#" target="_blank" rel="noopener noreferrer">Open</a>
+                        <a class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer">Source</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- Education Section -->
+
+    <section id="education" class="section">
+
+        <h2>Education</h2>
+
+        <h3>B.Tech (CSE - Data Science)</h3>
+
+        <p>
+            Suryodaya College of Engineering and Technology
+        </p>
+
+    </section>
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="section">
+
+        <div class="section-content contact-grid">
+
+            <div>
+                <h2>Contact</h2>
+                <p><strong>Email:</strong> <a href="mailto:jayswitagurde@gmail.com">jayswitagurde@gmail.com</a></p>
+                <p><strong>Phone:</strong> <a href="tel:+919325665641">+91 9325665641</a></p>
+                <p><strong>Location:</strong> Maharashtra, India</p>
+
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <h4>Availability</h4>
+                        <p>Open to full-time or contract roles. Available to start within 2–4 weeks.</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <h4>Resume</h4>
+                        <p>Download the latest CV for detailed experience and projects.</p>
+                        <a class="btn btn-secondary" href="resume.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
+                    </div>
+
+                    <div class="contact-card">
+                        <h4>Office</h4>
+                        <p>Maharashtra, India — remote-friendly.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div>
+                <h3>Contact Me</h3>
+
+                <form id="contactForm" data-endpoint="" novalidate>
+
+                    <label for="cname">Full name</label>
+                    <input id="cname" name="name" type="text" placeholder="Your name" required>
+
+                    <label for="cemail">Email</label>
+                    <input id="cemail" name="email" type="email" placeholder="you@example.com" required>
+
+                    <label for="csubject">Subject</label>
+                    <input id="csubject" name="subject" type="text" placeholder="Brief subject">
+
+                    <label for="cmessage">Message</label>
+                    <textarea id="cmessage" name="message" rows="6" placeholder="Write your message here" required></textarea>
+
+                    <!-- Honeypot for bots -->
+                    <input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none">
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn">Send Message</button>
+                        <button type="reset" class="btn btn-secondary">Reset</button>
+                    </div>
+
+                    <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
+                </form>
+
+                <p class="privacy-note">By contacting you agree to be reached regarding opportunities. I do not share your data.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="logo">Jayswita Gurde</div>
+                <p>Web Developer — clean, maintainable interfaces and production-ready handoffs.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/jayswita-gurde-94a259365" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/jayswita-0317" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+        <div class="footer-bottom">© <span id="year"></span> Jayswita Gurde — All rights reserved.</div>
+    </footer>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+
 </body>
 </html>

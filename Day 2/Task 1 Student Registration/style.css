@@ -1,0 +1,50 @@
+body{
+    background:#f8eaea;
+    font-family:"Times New Roman", serif;
+}
+
+.container{
+    width:700px;
+    margin:20px auto;
+    background:#f8eaea;
+    border:1px solid #999;
+    padding:25px;
+}
+
+h1{
+    text-align:center;
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+table{
+    width:100%;
+}
+
+td{
+    padding:8px;
+    font-size:24px;
+}
+
+input[type=text],
+input[type=password],
+input[type=email],
+textarea,
+select{
+    width:100%;
+    padding:5px;
+    border:1px solid #999;
+}
+
+textarea{
+    height:80px;
+}
+
+.btn{
+    text-align:center;
+}
+
+button{
+    padding:8px 20px;
+    font-size:18px;
+}

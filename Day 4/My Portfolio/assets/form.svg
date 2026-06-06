@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="20" fill="#071226"/>
+  <rect x="40" y="60" width="720" height="80" rx="12" fill="#0b1730" stroke="#0bbfff" stroke-opacity="0.12"/>
+  <rect x="40" y="160" width="720" height="340" rx="12" fill="#081122" stroke="#0bbfff" stroke-opacity="0.06"/>
+  <rect x="80" y="200" width="560" height="36" rx="6" fill="#0b1730"/>
+  <rect x="80" y="252" width="400" height="36" rx="6" fill="#0b1730"/>
+  <rect x="80" y="304" width="220" height="36" rx="6" fill="#0b1730"/>
+  <circle cx="680" cy="420" r="36" fill="#00bfff"/>
+  <path d="M80 160h120" stroke="#00bfff" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="110" fill="#00bfff" font-family="Arial, sans-serif" font-size="28">Registration UI</text>
+</svg>

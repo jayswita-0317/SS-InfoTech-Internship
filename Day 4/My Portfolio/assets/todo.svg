@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" rx="20" fill="#071226"/>
+  <rect x="80" y="80" width="640" height="440" rx="18" fill="#081122" stroke="#0bbfff" stroke-opacity="0.06"/>
+  <g fill="#0b1730">
+    <rect x="120" y="140" width="520" height="36" rx="8"/>
+    <rect x="120" y="196" width="520" height="36" rx="8"/>
+    <rect x="120" y="252" width="520" height="36" rx="8"/>
+  </g>
+  <circle cx="680" cy="480" r="36" fill="#00bfff"/>
+  <text x="140" y="110" fill="#00bfff" font-family="Arial, sans-serif" font-size="28">Task Manager</text>
+</svg>
